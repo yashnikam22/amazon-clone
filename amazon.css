@@ -1,0 +1,61 @@
+*{
+    margin: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+    border: border-box;
+
+}
+.navbar{
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+.logo-holder{
+    height: 50px;
+    width: 100px;
+
+}
+.logo{
+    background-image: url("/index.html/amazon\ ig.png");
+    height: 50px;
+    width: 100px;
+
+
+}
+.add1{
+    color: #cccccc;
+    font-size: 0.85rem;
+    margin-left: 15px;
+
+}
+.add2{
+    font-size: 1rem;
+    margin-left: 1rem;
+
+}
+.add-icon{
+    display: flex;
+    align-items: center;
+
+}
+.serach{
+    display: flex;
+    background-color: #febd6f;
+    width: 620px;
+    height: 40;
+    border-radius: 5px;
+}
+#serach-drop{
+    background-color: #f3f3f3;
+    width: 50px;
+    border-radius: 4px;
+    broder: none;
+}
+.input-type{
+    width: 520px;
+    font-size: 1 rem;
+    padding: 1px 2px;
+
+}
